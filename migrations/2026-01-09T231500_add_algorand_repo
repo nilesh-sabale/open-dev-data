@@ -1,2 +1,2 @@
 -- Add Algorand repository
-repadd Algorand https://github.com/nilesh-sabale/algorand-voting-dapp #dapp
+repadd Algorand https://github.com/nilesh-sabale/algorand1/tree/main/first_algo
